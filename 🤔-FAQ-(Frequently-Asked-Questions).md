@@ -12,3 +12,4 @@
 * Open an issue on GitHub and give me details according to the given template.
 ### 7. Other games support
 * I don't play any other games. If you need help with how you can do keymapping yourself I am here to guide you. :)
+* Join my Discord
